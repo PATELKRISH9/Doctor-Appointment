@@ -1,0 +1,207 @@
+@import url(app.css);
+
+.modal {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 99vh;
+  /* background-color: rgba(0, 0, 0, 0.322); */
+  z-index: 1;
+}
+
+.modal__content {
+  background: #0f172a;
+  border-radius: 8px;
+  padding: 1.5rem;
+  width: 80%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal__content h2 {
+  color: var(--light-blue);
+}
+
+.modal__content .btn {
+  font-size: 0.9rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 2%;
+  right: 2%;
+  font-size: 1.5rem;
+  color: var(--secondary-color);
+  cursor: pointer;
+}
+
+.book {
+  width: 80%;
+}
+
+.modal.flex-center {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.5);
+}
+
+/* Payment Method Styles */
+.payment-methods {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+
+.payment-btn {
+  padding: 1rem 2rem;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  font-weight: 600;
+  width: 200px;
+  text-align: center;
+}
+
+.payment-btn:hover {
+  background: white;
+  color: blue;
+  transform: translateY(-2px);
+}
+
+.payment-btn.selected {
+  background: white;
+  color: blue;
+  transform: translateY(-2px);
+}
+
+.card-payment-form {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid white;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  width: 100%;
+  text-align: center;
+}
+
+.card-payment-form h4 {
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.card-row {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  justify-content: center;
+}
+
+.card-row .form-input {
+  flex: 1;
+  max-width: 120px;
+}
+
+.payment-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: -1.5rem;
+  justify-content: center;
+}
+
+.secondary-btn {
+  padding: 0.8rem 1.5rem;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.secondary-btn:hover {
+  background: white;
+  color: blue;
+}
+
+/* File Upload Styles */
+.file-upload-section {
+  margin: 1rem 0;
+  width: 100%;
+  text-align: center;
+}
+
+.file-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: white;
+}
+
+.file-input {
+  padding: 0.5rem;
+  border: 2px dashed white;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+  width: 100%;
+}
+
+.file-input:hover {
+  border-color: #60a5fa;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.file-input::file-selector-button {
+  background: white;
+  color: #0f172a;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 1rem;
+}
+
+.uploaded-file {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: rgba(34, 197, 94, 0.2);
+  border: 1px solid #22c55e;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.uploaded-file span {
+  color: #22c55e;
+  font-weight: 500;
+}
+
+.uploaded-file a {
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.uploaded-file a:hover {
+  text-decoration: underline;
+}
